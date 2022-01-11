@@ -8,7 +8,7 @@ Are you in the therapeutic process and want to take advantage of other available
 
 The first route we can choose to treat alcoholism is to visit an addiction treatment clinic or an addiction treatment clinic. Psychotherapy in such clinics is conducted up to three times a week in the afternoon. The first stage of psychotherapy lasts from 4 to 6 months. Families of alcoholics may also choose such places.
 
-Related topic: [https://npaddictionclinic.com/detox/alcohol-addiction/](Alcohol detox)
+Related topic: [Alcohol detox](https://npaddictionclinic.com/detox/alcohol-addiction/)
 
 Another type of treatment is the outpatient treatment of alcoholism in day care units. Basic therapy lasts up to 8 weeks. Classes are held 5 times a week from 8am to 2pm. However, not all people can benefit from outpatient alcoholism treatment. It is influenced by social factors (the environment of people consuming alcohol) or problems with maintaining abstinence. Such persons may be referred for treatment in 24-hour wards for a period of 6 to 8 weeks. In the event of a life-threatening situation, a person addicted to alcohol is immediately referred to the withdrawal syndrome treatment unit. Hospitalization lasts from 7 to 10 days.
 
